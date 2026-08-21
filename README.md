@@ -3,6 +3,8 @@
 Concours is a curated online marketplace for exotic, electric, and performance cars. It's a capstone project built for the Flyrank AI Internship.
 
 > This is a demo project for learning purposes and is not affiliated with any car manufacturer.
+>
+> Link to app: https://cars-capstone-flyrank-ai-internship.vercel.app/
 
 ## What You Can Do
 
